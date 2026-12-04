@@ -56,21 +56,18 @@ export default function HomePage() {
         </p>
         <div className="mx-auto grid max-w-6xl gap-10 px-4 pb-16 pt-14 sm:px-6 md:grid-cols-2 md:items-center md:pt-20">
           <Reveal>
-            <p className="flex items-center gap-2 text-sm font-medium tracking-[0.3em] text-cinnabar">
+            <h1 className="font-serif text-5xl font-semibold leading-tight sm:text-6xl">
+              诗文
+            </h1>
+            <p className="mt-4 flex items-center gap-2 text-sm font-medium tracking-[0.3em] text-cinnabar">
               <span className="h-px w-8 bg-bronze" aria-hidden="true" />
               古诗文阅读
             </p>
-            <h1 className="mt-4 font-serif text-5xl font-semibold leading-tight sm:text-6xl">
-              诗文
-            </h1>
             <p className="mt-5 font-serif text-xl leading-relaxed text-ink-soft sm:text-2xl">
-              不变的只有星辰大海，
-              <br />
-              诗和远方。
+              不变的只有星辰大海诗和远方。
             </p>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-ink-soft">
-              《诗文》是一款简洁轻量的古诗文阅读应用，支持 Android 5.0
-              及以上。诗文、章句、典籍一应俱全，读得进去，也留得下来。
+              《诗文》是一款简洁轻量的古诗文阅读应用。
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <ButtonLink href="/download" size="lg">
