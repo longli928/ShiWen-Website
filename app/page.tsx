@@ -93,8 +93,8 @@ export default function HomePage() {
           </Reveal>
           <Reveal delay={0.15} className="relative">
             <PhoneShot
-              src="/screenshots/poems.jpg"
-              alt="诗文应用首页截图"
+              src="/screenshots/onepoem.jpg"
+              alt="首页一首截图"
               caption="首页 · 一首"
               priority
             />
@@ -165,8 +165,8 @@ export default function HomePage() {
           <div className="mt-10 grid gap-10 md:grid-cols-2 md:items-start">
             <Reveal className="order-2 md:order-1">
               <PhoneShot
-                src="/screenshots/onepoem.jpg"
-                alt="首页一首截图"
+                src="/screenshots/poems.jpg"
+                alt="诗文应用首页截图"
                 caption="首页 · 诗文"
               />
             </Reveal>
@@ -322,13 +322,12 @@ export default function HomePage() {
       <section id="download" className="scroll-mt-20 border-t border-paper-line py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <Reveal>
-            <span className="seal vertical-text mx-auto h-20 w-10 text-xl">诗文</span>
+            <span className="seal vertical-text mx-auto h-16 w-16 text-xl">诗文</span>
             <h2 className="mt-6 font-serif text-3xl font-semibold sm:text-4xl">
-              把诗文装进口袋
+              携诗文同行
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-ink-soft">
-              免费下载最新正式版 v1.1.3，支持 Android 5.0
-              及以上。下载链接来自 GitHub Release，无需注册。
+              下载最新正式版。下载链接来自 GitHub Release。
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <ButtonLink href="/download" size="lg">
