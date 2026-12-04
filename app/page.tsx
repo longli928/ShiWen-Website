@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import GithubIcon from "@/components/GithubIcon";
 import PhoneShot from "@/components/PhoneShot";
+import ShotCarousel from "@/components/ShotCarousel";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import { ButtonLink } from "@/components/ui/button";
@@ -122,13 +123,7 @@ export default function HomePage() {
             title="一眼见真章"
             description="以下全部为应用真实截图，未使用示意图替代。"
           />
-          <div className="mt-10 grid grid-cols-2 gap-x-4 gap-y-8 sm:grid-cols-3 lg:grid-cols-3">
-            {GALLERY.map((shot, i) => (
-              <Reveal key={shot.src} delay={(i % 3) * 0.1}>
-                <PhoneShot src={shot.src} alt={shot.alt} caption={shot.caption} />
-              </Reveal>
-            ))}
-          </div>
+          <ShotCarousel shots={GALLERY} />
         </div>
       </section>
 
@@ -232,12 +227,11 @@ export default function HomePage() {
           <SectionHeading
             eyebrow="问 AI"
             title="读不懂，就问一问"
-            description="译文、注解、赏析与自由问答，选中内容即可追问。"
+            description="译文、注解、赏析与自由问答。"
           />
-          <div className="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-3">
+          <div className="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-2">
             {[
               { title: "译文 · 注解 · 赏析", text: "一首诗的译文、注解与赏析，随读随看。" },
-              { title: "选中即可追问", text: "选中任意内容就能继续追问，不用重复提问。" },
               { title: "自建 AI 服务", text: "模型为 DeepSeek、GLM、Gemini。" },
             ].map((card, i) => (
               <Reveal key={card.title} delay={i * 0.1}>

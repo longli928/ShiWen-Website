@@ -7,11 +7,9 @@ import { Menu, X } from "lucide-react";
 import GithubIcon from "@/components/GithubIcon";
 
 const NAV = [
-  { href: "/#features", label: "功能" },
-  { href: "/#screenshots", label: "截图" },
-  { href: "/#poster", label: "海报" },
-  { href: "/download", label: "下载" },
+  { href: "/", label: "首页" },
   { href: "/changelog", label: "更新日志" },
+  { href: "/download", label: "下载" },
 ];
 
 export default function SiteHeader() {
@@ -30,7 +28,6 @@ export default function SiteHeader() {
           <span className="font-serif text-2xl font-semibold tracking-wide text-ink">
             诗文
           </span>
-          <span className="seal h-5 w-5 text-[11px]">诗</span>
         </Link>
 
         <nav className="hidden items-center gap-7 md:flex" aria-label="主导航">
@@ -50,7 +47,7 @@ export default function SiteHeader() {
             className="flex items-center gap-1.5 rounded-full border border-ink/15 px-3.5 py-1.5 text-sm text-ink transition-colors hover:border-bronze hover:text-bronze"
           >
             <GithubIcon className="h-4 w-4" />
-            开源
+            仓库
           </a>
         </nav>
 
@@ -87,7 +84,7 @@ export default function SiteHeader() {
             className="mt-1 flex items-center gap-2 rounded-lg px-3 py-3 text-base text-ink hover:bg-ink/5"
           >
             <GithubIcon className="h-4 w-4" />
-            GitHub 开源仓库
+            仓库
           </a>
         </nav>
       ) : null}

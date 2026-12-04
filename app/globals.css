@@ -62,3 +62,13 @@ body {
   background: var(--color-cinnabar);
   color: #fff;
 }
+
+/* 横向轮播：隐藏滚动条，保留拖动与滑动 */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
