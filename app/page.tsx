@@ -95,7 +95,7 @@ export default function HomePage() {
             <PhoneShot
               src="/screenshots/poems.jpg"
               alt="诗文应用首页截图"
-              caption="首页 · 诗文"
+              caption="首页 · 一首"
               priority
             />
           </Reveal>
@@ -167,7 +167,7 @@ export default function HomePage() {
               <PhoneShot
                 src="/screenshots/onepoem.jpg"
                 alt="首页一首截图"
-                caption="首页 · 一首"
+                caption="首页 · 诗文"
               />
             </Reveal>
             <ul className="order-1 space-y-5 md:order-2">
@@ -301,7 +301,7 @@ export default function HomePage() {
               <FeatureItem
                 icon={<ImageIcon className="h-4 w-4" aria-hidden="true" />}
                 title="可换纸纹主题"
-                text="换一种纸纹，换一种心境。"
+                text="内置八种模板，换一种风格，换一种心境。"
               />
               <FeatureItem
                 icon={<span className="seal h-5 w-5 text-[10px]">印</span>}
@@ -322,7 +322,7 @@ export default function HomePage() {
       <section id="download" className="scroll-mt-20 border-t border-paper-line py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <Reveal>
-            <span className="seal mx-auto h-12 w-12 text-xl">诗</span>
+            <span className="seal vertical-text mx-auto h-20 w-10 text-xl">诗文</span>
             <h2 className="mt-6 font-serif text-3xl font-semibold sm:text-4xl">
               把诗文装进口袋
             </h2>
@@ -355,31 +355,9 @@ export default function HomePage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <SectionHeading
             eyebrow="开源声明"
-            title="开源、免费、学习之作"
-            description="本项目基于原作者 @devilist01 的《古诗文》（商店版 1.3.2，包名 app.errang.com.poems）反编译产物，界面、业务逻辑与网络层完整重写为 Kotlin 工程；重写版包名 com.ShiWen，界面风格与交互流程沿用原版。"
+            title="MIT许可证"
+            description="本项目以 MIT 许可证开源：任何人都可以自由使用、复制、修改、合并、发布与分发，惟须在副本中保留原作者的版权声明与本许可证文本。"
           />
-          <Reveal className="mt-8">
-            <div className="rounded-2xl border border-paper-line bg-paper p-6 text-sm leading-relaxed text-ink-soft shadow-sm sm:p-8">
-              <p>
-                阅读、收藏等数据默认保存在本机；登录后收藏同步云端；AI
-                功能仅上传所问的诗文与问题文本。
-              </p>
-              <p className="mt-3">
-                源码以 MIT 许可证开源，见 GitHub 仓库。
-              </p>
-              <div className="mt-6">
-                <ButtonLink
-                  href="https://github.com/longli928/ShiWen"
-                  variant="outline"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <GithubIcon className="h-4 w-4" />
-                  longli928 / ShiWen
-                </ButtonLink>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
     </div>
