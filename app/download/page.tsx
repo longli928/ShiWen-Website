@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { AlertTriangle, Download, FileDown, RefreshCw } from "lucide-react";
+import { AlertTriangle, Download, FileDown, RefreshCw, Zap } from "lucide-react";
 import { getLatestRelease } from "@/lib/github";
 import { formatDateTimeZh } from "@/lib/format";
 import { ButtonLink } from "@/components/ui/button";
@@ -108,10 +108,9 @@ export default async function DownloadPage() {
 
               <div className="mt-6 space-y-3">
                 {result.data.assets.map((asset) => (
-                  <a
+                  <div
                     key={asset.name}
-                    href={asset.browser_download_url}
-                    className="flex items-center justify-between gap-4 rounded-xl border border-ink/10 px-4 py-4 transition-colors hover:border-cinnabar hover:bg-cinnabar-soft/50"
+                    className="flex flex-col gap-3 rounded-xl border border-ink/10 px-4 py-4 sm:flex-row sm:items-center sm:justify-between"
                   >
                     <span className="flex min-w-0 items-center gap-3">
                       <FileDown
@@ -127,11 +126,25 @@ export default async function DownloadPage() {
                         </span>
                       </span>
                     </span>
-                    <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-cinnabar px-4 py-2 text-sm font-medium text-white">
-                      <Download className="h-4 w-4" aria-hidden="true" />
-                      下载
+                    <span className="flex shrink-0 flex-wrap items-center justify-end gap-2">
+                      <a
+                        href={asset.browser_download_url}
+                        className="flex items-center gap-1.5 rounded-full bg-cinnabar px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-cinnabar-deep"
+                      >
+                        <Download className="h-4 w-4" aria-hidden="true" />
+                        下载
+                      </a>
+                      <a
+                        href={`https://cdn.gh-proxy.org/${asset.browser_download_url}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-1.5 rounded-full border border-bronze px-4 py-2 text-sm font-medium text-bronze transition-colors hover:bg-bronze-soft"
+                      >
+                        <Zap className="h-4 w-4" aria-hidden="true" />
+                        国内加速
+                      </a>
                     </span>
-                  </a>
+                  </div>
                 ))}
               </div>
 

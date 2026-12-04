@@ -37,7 +37,7 @@ export default async function SiteFooter() {
   return (
     <footer className="border-t border-paper-line bg-paper-deep/60">
       <div className="mx-auto max-w-6xl px-4 py-12 text-center sm:px-6">
-        <div>
+        <div className="text-left">
           <p className="font-serif text-xl font-semibold">诗文</p>
           <p className="mt-2 font-serif text-base leading-relaxed text-ink-soft">
             {poem.content}
