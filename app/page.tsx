@@ -15,22 +15,9 @@ import {
 } from "lucide-react";
 import GithubIcon from "@/components/GithubIcon";
 import PhoneShot from "@/components/PhoneShot";
-import ShotCarousel from "@/components/ShotCarousel";
 import Reveal from "@/components/Reveal";
 import SectionHeading from "@/components/SectionHeading";
 import { ButtonLink } from "@/components/ui/button";
-
-const GALLERY = [
-  { src: "/screenshots/poems.jpg", alt: "诗文首页截图", caption: "首页 · 诗文" },
-  { src: "/screenshots/onepoem.jpg", alt: "首页一首截图", caption: "首页 · 一首" },
-  { src: "/screenshots/read-horizontal.jpg", alt: "横排阅读截图", caption: "阅读 · 横排" },
-  { src: "/screenshots/read-vertical.jpg", alt: "竖排阅读截图", caption: "阅读 · 竖排" },
-  { src: "/screenshots/night.jpg", alt: "夜间模式截图", caption: "夜间模式" },
-  { src: "/screenshots/lock.jpg", alt: "诗笺锁屏截图", caption: "诗笺锁屏" },
-  { src: "/screenshots/widget.jpg", alt: "桌面小部件截图", caption: "桌面小部件" },
-  { src: "/screenshots/poster-preview.jpg", alt: "古风海报预览截图", caption: "海报预览" },
-  { src: "/screenshots/poster-saved.jpg", alt: "已保存的诗文海报截图", caption: "诗文 · 海报" },
-];
 
 function FeatureItem({
   icon,
@@ -112,18 +99,6 @@ export default function HomePage() {
               priority
             />
           </Reveal>
-        </div>
-      </section>
-
-      {/* 真实应用截图 */}
-      <section id="screenshots" className="scroll-mt-20 border-t border-paper-line py-16 sm:py-20">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <SectionHeading
-            eyebrow="真实截图"
-            title="一眼见真章"
-            description="以下全部为应用真实截图，未使用示意图替代。"
-          />
-          <ShotCarousel shots={GALLERY} />
         </div>
       </section>
 
@@ -306,15 +281,8 @@ export default function HomePage() {
       {/* 古风海报 */}
       <section id="poster" className="scroll-mt-20 border-t border-paper-line bg-paper-deep/50 py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 md:grid-cols-2 md:items-center">
-          <div className="grid grid-cols-2 gap-4">
+          <div>
             <Reveal>
-              <PhoneShot
-                src="/screenshots/poster-preview.jpg"
-                alt="古风海报预览截图"
-                caption="海报预览"
-              />
-            </Reveal>
-            <Reveal delay={0.1}>
               <PhoneShot
                 src="/screenshots/poster-saved.jpg"
                 alt="已保存的诗文海报截图"
@@ -393,9 +361,6 @@ export default function HomePage() {
           <Reveal className="mt-8">
             <div className="rounded-2xl border border-paper-line bg-paper p-6 text-sm leading-relaxed text-ink-soft shadow-sm sm:p-8">
               <p>
-                本项目为个人学习性质的重写实现，与原版应用的作者及发布方无关；诗文内容版权归原作者与内容提供方所有，仅提供阅读工具，不作商业用途。
-              </p>
-              <p className="mt-3">
                 阅读、收藏等数据默认保存在本机；登录后收藏同步云端；AI
                 功能仅上传所问的诗文与问题文本。
               </p>
@@ -415,10 +380,6 @@ export default function HomePage() {
               </div>
             </div>
           </Reveal>
-          <p className="mt-6 text-center text-sm text-ink-faint">
-            技术：Kotlin 1.9 · Jetpack Compose · Gradle 8.13 · JDK 17 ·
-            minSdk 21 / targetSdk 28 / compileSdk 36
-          </p>
         </div>
       </section>
     </div>
