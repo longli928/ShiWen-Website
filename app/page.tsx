@@ -1,3 +1,4 @@
+import Image from "next/image";
 import {
   BookOpen,
   Bookmark,
@@ -59,7 +60,7 @@ export default function HomePage() {
             <h1 className="font-serif text-5xl font-semibold leading-tight sm:text-6xl">
               诗文
             </h1>
-            <p className="mt-4 flex items-center gap-2 text-sm font-medium tracking-[0.3em] text-cinnabar">
+            <p className="mt-4 flex items-center justify-end gap-2 text-sm font-medium tracking-[0.3em] text-cinnabar">
               <span className="h-px w-8 bg-bronze" aria-hidden="true" />
               古诗文阅读
             </p>
@@ -319,7 +320,13 @@ export default function HomePage() {
       <section id="download" className="scroll-mt-20 border-t border-paper-line py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-4 text-center sm:px-6">
           <Reveal>
-            <span className="seal vertical-text mx-auto h-16 w-16 text-xl">诗文</span>
+            <Image
+              src="/app-icon.png"
+              alt="诗文印章"
+              width={64}
+              height={64}
+              className="mx-auto"
+            />
             <h2 className="mt-6 font-serif text-3xl font-semibold sm:text-4xl">
               携诗文同行
             </h2>
