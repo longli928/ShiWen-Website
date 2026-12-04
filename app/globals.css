@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* 宣纸白 / 墨色 / 朱砂红 / 古铜金 */
+  --color-paper: #faf6ee;
+  --color-paper-deep: #f2ecdd;
+  --color-paper-line: #e5dcc4;
+  --color-ink: #221d16;
+  --color-ink-soft: #5b5344;
+  --color-ink-faint: #8a8172;
+  --color-cinnabar: #b23a2e;
+  --color-cinnabar-deep: #8f2c22;
+  --color-cinnabar-soft: #f7e8e4;
+  --color-bronze: #a67c37;
+  --color-bronze-light: #c9a86a;
+  --color-bronze-soft: #f4ecda;
+
+  --font-sans: var(--font-noto-sans), "Noto Sans SC", "PingFang SC",
+    "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: var(--font-noto-serif), "Noto Serif SC", "Songti SC",
+    "STSong", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 宣纸底纹：淡淡的晕染，不抢内容 */
+.paper-texture {
+  background-image:
+    radial-gradient(ellipse 80% 50% at 20% 0%, rgba(166, 124, 55, 0.07), transparent 60%),
+    radial-gradient(ellipse 60% 40% at 90% 10%, rgba(178, 58, 46, 0.05), transparent 60%),
+    radial-gradient(ellipse 70% 60% at 50% 110%, rgba(166, 124, 55, 0.06), transparent 60%);
+}
+
+/* 竖排文字（用于装饰性题字） */
+.vertical-text {
+  writing-mode: vertical-rl;
+  letter-spacing: 0.35em;
+}
+
+/* 印章 */
+.seal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-cinnabar);
+  color: #fff;
+  font-family: var(--font-serif);
+  border-radius: 0.375rem;
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35);
+}
+
+::selection {
+  background: var(--color-cinnabar);
+  color: #fff;
+}
