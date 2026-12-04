@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 /** 页脚：品牌简介与链接。 */
 export default function SiteFooter() {
   return (
@@ -15,7 +13,7 @@ export default function SiteFooter() {
           </p>
         </div>
 
-        <div className="mt-10 flex flex-col gap-3 border-t border-paper-line pt-6 text-sm text-ink-faint sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 border-t border-paper-line pt-6 text-sm text-ink-faint">
           <p>
             © 2026 longli928 · MIT 许可证 ·{" "}
             <a
@@ -27,17 +25,6 @@ export default function SiteFooter() {
               GitHub 仓库
             </a>
           </p>
-          <nav className="flex gap-5" aria-label="页脚导航">
-            <Link href="/" className="hover:text-cinnabar">
-              首页
-            </Link>
-            <Link href="/download" className="hover:text-cinnabar">
-              下载
-            </Link>
-            <Link href="/changelog" className="hover:text-cinnabar">
-              更新日志
-            </Link>
-          </nav>
         </div>
       </div>
     </footer>
