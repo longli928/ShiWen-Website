@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://shiwen-website.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://shiwen.vercel.app";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

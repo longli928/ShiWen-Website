@@ -21,7 +21,7 @@
 | 变量 | 值 | 说明 |
 | ---- | -- | ---- |
 | `GITHUB_TOKEN` | GitHub 个人访问令牌 | 提高 GitHub API 限流额度；不填也能工作。只在 Vercel 后台填写，不要写进代码或提交到仓库。 |
-| `NEXT_PUBLIC_SITE_URL` | 网站正式域名，如 `https://shi-wen.example.com` | 用于 canonical、Open Graph、sitemap、robots.txt。不填时默认 `https://shiwen-website.vercel.app`。 |
+| `NEXT_PUBLIC_SITE_URL` | 网站正式域名，如 `https://shi-wen.example.com` | 用于 canonical、Open Graph、sitemap、robots.txt。不填时默认 `https://shiwen.vercel.app`。 |
 
 添加或修改环境变量后，需要重新部署（Redeploy）才生效。
 

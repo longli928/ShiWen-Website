@@ -19,7 +19,7 @@ const notoSerif = Noto_Serif_SC({
 });
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://shiwen-website.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://shiwen.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

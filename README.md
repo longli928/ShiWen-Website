@@ -54,7 +54,7 @@ npm start        # 以生产模式运行构建产物
 | 变量 | 必填 | 说明 |
 | ---- | ---- | ---- |
 | `GITHUB_TOKEN` | 否 | GitHub 个人访问令牌（公开仓库读取即可，无需特殊权限）。不填也能工作；填了可提高 GitHub API 限流额度。切勿把 token 提交到仓库。 |
-| `NEXT_PUBLIC_SITE_URL` | 否 | 网站对外地址，用于 canonical、Open Graph、sitemap、robots.txt。未设置时默认 `https://shiwen-website.vercel.app`，部署后请改为真实域名。 |
+| `NEXT_PUBLIC_SITE_URL` | 否 | 网站对外地址，用于 canonical、Open Graph、sitemap、robots.txt。未设置时默认 `https://shiwen.vercel.app`，部署后请改为真实域名。 |
 
 ## 目录结构
 
